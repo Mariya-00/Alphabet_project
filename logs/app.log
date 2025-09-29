@@ -1,0 +1,86 @@
+2025-09-28 15:53:30,830 [INFO] Received input: aa
+2025-09-28 15:53:33,701 [INFO] Result: [1]
+2025-09-28 15:53:38,677 [INFO] Received input: a_
+2025-09-28 15:53:41,386 [INFO] Result: [0]
+2025-09-28 15:54:07,428 [INFO] Received input: abbcc
+2025-09-28 15:54:10,121 [INFO] Result: [2, 6]
+2025-09-28 15:54:23,502 [INFO] Received input: dz_a_aazzaaa
+2025-09-28 15:54:26,211 [INFO] Result: [28, 53, 1]
+2025-09-28 15:54:37,497 [INFO] Received input: abcdabcdab
+2025-09-28 15:54:40,191 [INFO] Result: [2, 7, 7]
+2025-09-28 15:54:43,537 [INFO] Received input: abcdabcdab_
+2025-09-28 15:54:46,245 [INFO] Result: [2, 7, 7, 0]
+2025-09-28 15:54:57,430 [INFO] Received input: zdaaaaaaaabaaaaaaaabaaaaaaaabbaa
+2025-09-28 15:55:00,168 [INFO] Result: [34]
+2025-09-28 15:55:10,839 [INFO] Received input: zza_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_
+2025-09-28 15:55:13,542 [INFO] Result: [26]
+2025-09-28 15:55:23,751 [INFO] Received input: za_a_a_a_a_a_a_a_a_a_a_a_a_azaaa
+2025-09-28 15:55:26,453 [INFO] Result: [40, 1]
+2025-09-28 16:15:13,373 [INFO] Received input: dz_a_aazzaaa
+2025-09-28 16:15:16,175 [INFO] Result: [28, 53, 1]
+2025-09-28 16:18:54,770 [INFO] Received input: abbcc
+2025-09-28 16:18:57,472 [INFO] Result: [2, 6]
+2025-09-28 12:28:15,480 [INFO] Received input: abbcc
+2025-09-28 12:28:15,559 [INFO] Result: [2, 6]
+2025-09-28 12:29:30,436 [INFO] Received input: aa
+2025-09-28 12:29:30,508 [INFO] Result: [1]
+2025-09-28 12:29:33,315 [INFO] Received input: a_
+2025-09-28 12:29:33,359 [INFO] Result: [0]
+2025-09-28 12:30:05,794 [INFO] Received input: zdaaaaaaaabaaaaaaaabaaaaaaaabbaa
+2025-09-28 12:30:05,865 [INFO] Result: [34]
+2025-09-28 12:30:15,880 [INFO] Received input: zza_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_
+2025-09-28 12:30:15,944 [INFO] Result: [26]
+2025-09-28 12:30:23,841 [INFO] Received input: za_a_a_a_a_a_a_a_a_a_a_a_a_azaaa
+2025-09-28 12:30:23,892 [INFO] Result: [40, 1]
+2025-09-28 12:30:37,385 [INFO] Received input: abcdabcdab_
+2025-09-28 12:30:37,434 [INFO] Result: [2, 7, 7, 0]
+2025-09-28 12:30:41,233 [INFO] Received input: abcdabcdab
+2025-09-28 12:30:41,317 [INFO] Result: [2, 7, 7]
+2025-09-28 12:30:48,858 [INFO] Received input: dz_a_aazzaaa
+2025-09-28 12:30:48,927 [INFO] Result: [28, 53, 1]
+2025-09-28 12:30:58,912 [INFO] Received input: abbcc
+2025-09-28 12:30:58,977 [INFO] Result: [2, 6]
+2025-09-28 12:31:03,291 [INFO] Received input: a
+2025-09-28 12:31:03,329 [INFO] Result: [0]
+2025-09-28 12:31:09,580 [INFO] Received input: bb
+2025-09-28 12:31:09,650 [INFO] Result: [2]
+2025-09-28 12:31:19,519 [INFO] Received input: zza
+2025-09-28 12:31:19,636 [INFO] Result: [0]
+2025-09-28 12:34:13,843 [INFO] Received input: abbcc
+2025-09-28 12:34:13,906 [INFO] Result: [2, 6]
+2025-09-28 12:34:20,110 [INFO] Received input: aa
+2025-09-28 12:34:20,181 [INFO] Result: [1]
+2025-09-28 12:34:22,698 [INFO] Received input: a_
+2025-09-28 12:34:22,765 [INFO] Result: [0]
+2025-09-28 12:34:43,352 [INFO] Received input: za_a_a_a_a_a_a_a_a_a_a_a_a_azaaa
+2025-09-28 12:34:43,414 [INFO] Result: [40, 1]
+2025-09-28 12:34:55,436 [INFO] Received input: zza_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_a_
+2025-09-28 12:34:55,515 [INFO] Result: [26]
+2025-09-28 12:35:05,068 [INFO] Received input: zdaaaaaaaabaaaaaaaabaaaaaaaabbaa
+2025-09-28 12:35:05,134 [INFO] Result: [34]
+2025-09-28 12:35:18,320 [INFO] Received input: abcdabcdab_
+2025-09-28 12:35:18,386 [INFO] Result: [2, 7, 7, 0]
+2025-09-28 12:35:20,742 [INFO] Received input: abcdabcdab
+2025-09-28 12:35:20,810 [INFO] Result: [2, 7, 7]
+2025-09-28 12:35:34,209 [INFO] Received input: dz_a_aazzaaa
+2025-09-28 12:35:34,272 [INFO] Result: [28, 53, 1]
+2025-09-29 05:13:33,618 [INFO] Received input: aa
+2025-09-29 05:13:33,652 [INFO] Result: [1]
+2025-09-29 05:13:41,323 [INFO] Received input: b_
+2025-09-29 05:13:41,341 [INFO] Result: [0]
+2025-09-29 05:48:49,636 [INFO] Received input: abbcc
+2025-09-29 05:48:49,694 [INFO] Result: [2, 6]
+2025-09-29 05:50:03,246 [INFO] Received input: dza_ab
+2025-09-29 05:50:03,267 [INFO] Result: [30]
+2025-09-29 05:50:26,873 [INFO] Received input: zzza_bbb_b_b_aaaaa
+2025-09-29 05:50:26,890 [INFO] Result: [15]
+2025-09-29 05:50:41,014 [INFO] Received input: hga_abccc_z
+2025-09-29 05:50:41,035 [INFO] Result: [20, 0, 0]
+2025-09-29 05:51:01,821 [INFO] Received input: qrsw_acc_zhar_mn
+2025-09-29 05:51:01,837 [INFO] Result: [147]
+2025-09-29 05:51:26,516 [INFO] Received input: jhabcc_z_ef_z
+2025-09-29 05:51:26,534 [INFO] Result: [54, 0]
+2025-09-29 05:51:31,470 [INFO] Received input: jhabcc_z_ef_zab
+2025-09-29 05:51:31,487 [INFO] Result: [54, 2]
+2025-09-29 06:04:08,455 [INFO] Received input: aa
+2025-09-29 06:04:08,584 [INFO] Result: [1]
